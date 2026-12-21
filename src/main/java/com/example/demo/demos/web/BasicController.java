@@ -66,7 +66,7 @@ public class BasicController {
     }
 
     @ModelAttribute
-    public void parseU (@RequestParam(name = "name", defaultValue = "unknown user") String name
+    public void parseUsss (@RequestParam(name = "name", defaultValue = "unknown user") String name
             , @RequestParam(name = "age", defaultValue = "12") Integer age, User user) {
         user.setName("zhangsan");
         user.setAge(18);
