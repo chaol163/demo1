@@ -70,6 +70,6 @@ public class BasicController {
             , @RequestParam(name = "age", defaultValue = "12") Integer age, User user) {
         user.setName("zhangsan");
         user.setAge(18);
-        System.out.println("新建用户成功");
+        System.out.println("新建用户成功,新加功能");
     }
 }
