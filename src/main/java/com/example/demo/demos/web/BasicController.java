@@ -65,10 +65,11 @@ public class BasicController {
         user.setAge(18);
     }
 
-    @ModelAttribute
+    @RequestMapping("/add")
     public void parseUsss (@RequestParam(name = "name", defaultValue = "unknown user") String name
             , @RequestParam(name = "age", defaultValue = "12") Integer age, User user) {
         user.setName("zhangsan");
         user.setAge(18);
+        System.out.println("新建用户成功,新加功能");
     }
 }
